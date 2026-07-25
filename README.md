@@ -2,9 +2,9 @@
 
 > **Document Type:** System Architecture & Technical Report  
 > **Project Name:** English Learning Application (`EnglishLearningApp`)  
-> **Lead Developer:** Thanh Danh
-> **Start date: 15-07-2026
-> **End date: 25-07-2026
+> **Lead Developer:** Thanh Danh <br>
+> **Start date:** 15-07-2026 <br>
+> **End date:** 25-07-2026 <br>
 > **Course / Unit:** Software Architecture & Design Patterns (LTD)  
 > **Core Frameworks:** JavaFX, FXML, Java Standard Edition  
 
