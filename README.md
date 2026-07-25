@@ -22,18 +22,19 @@ Báo cáo tập trung phân tích việc ứng dụng **6 mẫu thiết kế chu
 
 ## 🖼️ Application Interfaces & Visual Illustrations (Hình Ảnh Minh Họa)
 
-| 1. Authentication View | 2. Dashboard & Course TreeView |
-| :---: | :---: |
-| > [<img width="811" height="646" alt="Screenshot 2026-07-25 204943" src="https://github.com/user-attachments/assets/4e2e93a7-619f-43e5-a36d-e514d4aa210a" />
-] | 
+| 1. Authentication View | 
+| :---: |
+| > [<img width="811" height="646" alt="Screenshot 2026-07-25 204943" src="https://github.com/user-attachments/assets/4e2e93a7-619f-43e5-a36d-e514d4aa210a" />]| 
+| *Giao diện Đăng nhập hệ thống (`LoginController` / `primary.fxml`)* |
+| 2. Dashboard & Course TreeView |
+| :---: |
 > [<img width="803" height="648" alt="Screenshot 2026-07-25 205001" src="https://github.com/user-attachments/assets/cef6f273-5150-4da6-8199-3b8fd08100df" />]|
-| *Giao diện Đăng nhập hệ thống (`LoginController` / `primary.fxml`)* | *Màn hình Dashboard render cây bài học bằng Composite Pattern* |
+| *Màn hình Dashboard render cây bài học bằng Composite Pattern* |
 
 | 3. Quiz Practice Engine 
 | :---: |
-| > [ <img width="802" height="646" alt="Screenshot 2026-07-25 205018" src="https://github.com/user-attachments/assets/04228aa9-5832-4792-ad38-04d212b63be1" />
-] |
-| *Giao diện Luyện tập làm bài & Gợi ý (`PracticeController`)
+| > [ <img width="802" height="646" alt="Screenshot 2026-07-25 205018" src="https://github.com/user-attachments/assets/04228aa9-5832-4792-ad38-04d212b63be1" />]|
+| *Giao diện Luyện tập làm bài & Gợi ý (`PracticeController`)|
 
 ---
 
