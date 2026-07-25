@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TreeView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" styleClass="Container" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ltd.englishlearningapp.DashboardController">
+   <children>
+      <Label fx:id="lblWelcome" layoutX="23.0" layoutY="12.0" prefHeight="42.0" prefWidth="562.0" text="Diem: 0 XP">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TreeView fx:id="treeCourses" layoutX="22.0" layoutY="55.0" prefHeight="328.0" prefWidth="561.0" />
+   </children>
+</AnchorPane>

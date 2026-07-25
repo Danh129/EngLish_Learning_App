@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" spacing="20.0" styleClass="Container" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ltd.englishlearningapp.PracticeController">
+   <children>
+      <Label fx:id="lblQuestionText" alignment="CENTER" prefWidth="400.0" text="Đang tải câu hỏi....." textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtAnswer" maxWidth="400.0" prefHeight="40.0" promptText="Nhập đáp án của bạn vào đây....">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </TextField>
+      <HBox alignment="CENTER" prefHeight="60.0" prefWidth="600.0" spacing="20.0" styleClass="Container">
+         <children>
+            <Button fx:id="btnHint" mnemonicParsing="false" onAction="#handleShowHint" style="-fx-background-color: #ffc107; -fx-text-fill: black; -fx-font-weight: bold;" styleClass="Button" text="Xem goi y">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#handleSubmitAnswer" style="-fx-background-color: #28a745; -fx-text-fill: white; -fx-font-weight: bold;" styleClass="Button" text="Nop Bai">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+         </children>
+      </HBox>
+   </children>
+</VBox>
