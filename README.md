@@ -3,8 +3,8 @@
 > **Document Type:** System Architecture & Technical Report  
 > **Project Name:** English Learning Application (`EnglishLearningApp`)  
 > **Lead Developer:** Thanh Danh
-> **Start date:** 15-07-2026
-> **End date:** 25-07-2026
+> **Start date: 15-07-2026
+> **End date: 25-07-2026
 > **Course / Unit:** Software Architecture & Design Patterns (LTD)  
 > **Core Frameworks:** JavaFX, FXML, Java Standard Edition  
 
@@ -24,7 +24,8 @@ Báo cáo tập trung phân tích việc ứng dụng **6 mẫu thiết kế chu
 
 | 1. Authentication View | 2. Dashboard & Course TreeView |
 | :---: | :---: |
-| > [<img width="811" height="646" alt="Screenshot 2026-07-25 204943" src="https://github.com/user-attachments/assets/4e2e93a7-619f-43e5-a36d-e514d4aa210a" />] | 
+| > [<img width="811" height="646" alt="Screenshot 2026-07-25 204943" src="https://github.com/user-attachments/assets/4e2e93a7-619f-43e5-a36d-e514d4aa210a" />
+] | 
 > [<img width="803" height="648" alt="Screenshot 2026-07-25 205001" src="https://github.com/user-attachments/assets/cef6f273-5150-4da6-8199-3b8fd08100df" />]|
 | *Giao diện Đăng nhập hệ thống (`LoginController` / `primary.fxml`)* | *Màn hình Dashboard render cây bài học bằng Composite Pattern* |
 
